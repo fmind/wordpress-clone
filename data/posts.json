@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "title": "Hello World",
+    "content": "Welcome to WordPress Clone!",
+    "author": "Admin",
+    "createdAt": "2026-05-01T09:03:37.928Z",
+    "updatedAt": "2026-05-01T09:03:37.928Z"
+  },
+  {
+    "id": "2",
+    "title": "Second Post",
+    "content": "This is another sample post.",
+    "author": "Editor",
+    "createdAt": "2026-05-01T09:03:37.928Z",
+    "updatedAt": "2026-05-01T09:03:37.928Z"
+  }
+]
