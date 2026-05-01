@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "hello-world",
+    "title": "Hello World",
+    "excerpt": "This is the first post.",
+    "content": "This is the content of the first post.",
+    "date": "2023-10-26"
+  },
+  {
+    "slug": "angular-ssr",
+    "title": "Angular SSR is Awesome",
+    "excerpt": "Learn why Angular SSR rocks.",
+    "content": "Content about Angular SSR...",
+    "date": "2023-10-27"
+  }
+]
