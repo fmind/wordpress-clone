@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Node.js",
+    "content": "Node.js is a powerful JavaScript runtime built on Chrome's V8 JavaScript engine...",
+    "author": "Admin",
+    "date": "2026-05-01T10:11:45.693Z"
+  },
+  {
+    "id": 2,
+    "title": "The Power of TypeScript",
+    "content": "TypeScript adds optional static typing to JavaScript, making it easier to build robust applications.",
+    "author": "Admin",
+    "date": "2026-05-01T10:11:45.693Z"
+  },
+  {
+    "id": 3,
+    "title": "Benchmarking Web Frameworks",
+    "content": "When choosing a framework, performance is often a key consideration. Here is a comparison...",
+    "author": "Admin",
+    "date": "2026-05-01T10:11:45.693Z"
+  }
+]
