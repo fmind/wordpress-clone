@@ -1,0 +1,26 @@
+<div class="max-w-4xl mx-auto px-4 py-8">
+  <h1 class="text-4xl font-bold mb-8 text-gray-900">Posts</h1>
+
+  @if (postsResource.isLoading()) {
+    <p class="text-gray-600">Loading posts...</p>
+  } @else if (postsResource.error()) {
+    <p class="text-red-600">Error loading posts.</p>
+  } @else {
+    <div class="space-y-8">
+      @for (post of postsResource.value(); track post.slug) {
+        <article class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+          <h2 class="text-2xl font-semibold mb-2">
+            <a [routerLink]="['/posts', post.slug]" class="text-blue-600 hover:text-blue-800 hover:underline">
+              {{ post.title }}
+            </a>
+          </h2>
+          <div class="text-sm text-gray-500 mb-4">{{ post.date }}</div>
+          <p class="text-gray-700 leading-relaxed">{{ post.excerpt }}</p>
+        </article>
+      }
+      @empty {
+        <p class="text-gray-600">No posts found.</p>
+      }
+    </div>
+  }
+</div>
