@@ -1,0 +1,44 @@
+<div class="max-w-4xl mx-auto p-6">
+  <div class="flex justify-between items-center mb-8">
+    <h1 class="text-3xl font-bold text-gray-800">Admin Dashboard</h1>
+    <div>
+      <a routerLink="/admin/new" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded shadow mr-4">
+        Create New Post
+      </a>
+      <button (click)="logout()" class="bg-gray-600 hover:bg-gray-700 text-white px-4 py-2 rounded shadow">
+        Logout
+      </button>
+    </div>
+  </div>
+
+  <div *ngIf="feedbackMessage"
+       class="p-4 mb-6 rounded text-white font-medium"
+       [ngClass]="feedbackType === 'success' ? 'bg-green-500' : 'bg-red-500'">
+    {{ feedbackMessage }}
+  </div>
+
+  <div class="bg-white shadow rounded-lg overflow-hidden">
+    <table class="min-w-full divide-y divide-gray-200">
+      <thead class="bg-gray-50">
+        <tr>
+          <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Title</th>
+          <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Slug</th>
+          <th scope="col" class="px-6 py-3 text-right text-xs font-medium text-gray-500 uppercase tracking-wider">Actions</th>
+        </tr>
+      </thead>
+      <tbody class="bg-white divide-y divide-gray-200">
+        <tr *ngFor="let post of posts">
+          <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">{{ post.title }}</td>
+          <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">{{ post.slug }}</td>
+          <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+            <a [routerLink]="['/admin/edit', post.slug]" class="text-indigo-600 hover:text-indigo-900 mr-4">Edit</a>
+            <button (click)="deletePost(post.slug)" class="text-red-600 hover:text-red-900">Delete</button>
+          </td>
+        </tr>
+        <tr *ngIf="posts.length === 0">
+          <td colspan="3" class="px-6 py-4 text-center text-sm text-gray-500">No posts found. Create one!</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
