@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "my-post",
+    "title": "Hello",
+    "body": "world",
+    "date": "2026-05-01T10:55:12.573Z"
+  },
+  {
+    "slug": "my-first-post",
+    "title": "My First Post",
+    "body": "# Hello World\nThis is my first post on wp-mini.",
+    "date": "2026-05-01T11:06:40.327Z"
+  }
+]
