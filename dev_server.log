@@ -1,0 +1,28 @@
+
+> tmp-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 549ms
+
+○ Compiling /admin ...
+ GET /admin 200 in 5.4s (next.js: 5.0s, application-code: 397ms)
+ GET /api/posts 200 in 694ms (next.js: 662ms, application-code: 32ms)
+ GET /admin/new 200 in 770ms (next.js: 700ms, application-code: 70ms)
+ POST /api/posts 201 in 22ms (next.js: 6ms, application-code: 16ms)
+ GET /admin 200 in 69ms (next.js: 43ms, application-code: 26ms)
+ GET /admin 200 in 61ms (next.js: 6ms, application-code: 55ms)
+ GET /api/posts 200 in 10ms (next.js: 3ms, application-code: 7ms)
+ GET /api/posts 200 in 20ms (next.js: 4ms, application-code: 16ms)
+ GET /admin/edit/test-post 200 in 2.7s (next.js: 2.6s, application-code: 101ms)
+ GET /api/posts/test-post 200 in 2.1s (next.js: 2.0s, application-code: 26ms)
+ GET /api/posts/test-post 200 in 56ms (next.js: 33ms, application-code: 23ms)
+ PUT /api/posts/test-post 200 in 30ms (next.js: 6ms, application-code: 23ms)
+ GET /admin 200 in 62ms (next.js: 9ms, application-code: 53ms)
+ GET /admin 200 in 67ms (next.js: 6ms, application-code: 60ms)
+ GET /api/posts 200 in 21ms (next.js: 4ms, application-code: 16ms)
+ GET /api/posts 200 in 21ms (next.js: 4ms, application-code: 16ms)
+ DELETE /api/posts/test-post 204 in 31ms (next.js: 19ms, application-code: 12ms)
+ GET /api/posts 200 in 43ms (next.js: 4ms, application-code: 39ms)
